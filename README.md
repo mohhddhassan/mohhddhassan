@@ -36,7 +36,7 @@ Data Engineer passionate about real-time analytics and building scalable data in
 
 ### Currently Building
 
-<img src="https://raw.githubusercontent.com/mohhddhassan/adaptive-retrieval-learning/main/assets/brand/arl-icon.svg" width="48" alt="ARL"> #### [Adaptive Retrieval Learning (ARL)](https://github.com/mohhddhassan/adaptive-retrieval-learning)
+#### [Adaptive Retrieval Learning (ARL)](https://github.com/mohhddhassan/adaptive-retrieval-learning)
 
 [![CI](https://github.com/mohhddhassan/adaptive-retrieval-learning/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mohhddhassan/adaptive-retrieval-learning/actions/workflows/ci.yml)
 ![License](https://img.shields.io/badge/License-MIT-green)
