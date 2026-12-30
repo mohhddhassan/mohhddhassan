@@ -32,7 +32,31 @@ Data Engineer passionate about real-time analytics and building scalable data in
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
+---
 
+### Currently Building
+
+<img src="https://raw.githubusercontent.com/mohhddhassan/adaptive-retrieval-learning/main/assets/brand/arl-icon.svg" width="48" alt="ARL">
+
+#### [Adaptive Retrieval Learning (ARL)](https://github.com/mohhddhassan/adaptive-retrieval-learning)
+
+[![CI](https://github.com/mohhddhassan/adaptive-retrieval-learning/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mohhddhassan/adaptive-retrieval-learning/actions/workflows/ci.yml)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Status](https://img.shields.io/badge/Status-In%20Development-7C3AED)
+
+An open-source learning application built around active recall,
+adaptive assessments and spaced repetition.
+
+- Personalised review scheduling based on learning performance
+- Multiple-choice, written and scenario-based questions
+- Optional AI-assisted grading with self-grading fallback
+- Extensible YAML-based course architecture
+
+Currently featuring ClickHouse® with 31 concepts and 135 questions.
+
+**Built with:** TypeScript · React · Bun · Express · SQLite
+
+---
 ---
 
 ### Projects at a Glance
